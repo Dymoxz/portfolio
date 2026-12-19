@@ -12,29 +12,30 @@
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
-  <body>
+  <body id="top">
     <header class="navbar">
       <div class="container nav-inner">
-        <a href="#top" class="brand" aria-label="Home">
-          <span class="brand-badge">DW</span>
-        </a>
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="nl" aria-pressed="false">NL</button>
+        </div>
 
         <nav class="nav-links" aria-label="Primary">
-          <a href="#projects">Projects</a>
-          <a href="#skills">Skills</a>
-          <a href="#about">About</a>
-          <a href="#contact" class="btn btn-primary btn-sm">Say Hi</a>
+          <a href="#projects" data-i18n="nav.projects">Projects</a>
+          <a href="#skills" data-i18n="nav.skills">Skills</a>
+          <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#contact" class="btn btn-primary btn-sm" data-i18n="nav.sayHi">Say Hi</a>
         </nav>
       </div>
     </header>
 
-    <main id="top">
+    <main>
       <section class="hero">
         <div class="container hero-grid">
           <div class="hero-copy">
             <span class="badge badge-mint">
               <span class="status-dot" aria-hidden="true"></span>
-              CS Student · Open to opportunities
+              <span data-i18n="hero.status">CS Student · Open to opportunities</span>
             </span>
 
             <h1>
@@ -43,14 +44,14 @@
               software.
             </h1>
 
-            <p class="lead">
+            <p class="lead" data-i18n="hero.lead">
               I'm Dymo Waltheer, an Informatica student at Avans Hogeschool in
               Breda. I care about clean UI/UX as much as solid code, building
               across Android, web, and backend.
             </p>
 
             <div class="hero-actions">
-              <a href="#projects" class="btn btn-primary">View Projects</a>
+              <a href="#projects" class="btn btn-primary" data-i18n="hero.cta">View Projects</a>
               <a
                 href="https://github.com/Dymoxz"
                 class="btn btn-neutral"
@@ -103,6 +104,7 @@
                 <img
                   src="images/profile.jpg"
                   alt="Dymo Waltheer sitting outdoors overlooking the mountains"
+                  data-i18n-alt="profile.alt"
                   class="profile-photo"
                 />
               </div>
@@ -120,15 +122,15 @@
                 <div class="stats-row">
                   <div class="stat-box">
                     <strong>2027</strong>
-                    <span>Graduating</span>
+                    <span data-i18n="profile.statGraduating">Graduating</span>
                   </div>
                   <div class="stat-box">
                     <strong>10+</strong>
-                    <span>Frameworks</span>
+                    <span data-i18n="profile.statFrameworks">Frameworks</span>
                   </div>
                   <div class="stat-box">
                     <strong>C1</strong>
-                    <span>English</span>
+                    <span data-i18n="profile.statEnglish">English</span>
                   </div>
                 </div>
               </div>
@@ -159,19 +161,19 @@
       <section id="projects" class="section">
         <div class="container">
           <div class="section-heading">
-            <h2>Selected Projects</h2>
-            <span class="badge badge-yellow">Projects</span>
+            <h2 data-i18n="projects.heading">Selected Projects</h2>
+            <span class="badge badge-yellow" data-i18n="projects.badge">Projects</span>
           </div>
 
           <div class="projects-grid">
             <article class="card project-card">
               <div class="project-banner banner-pink">
                 <span class="project-index">01</span>
-                <span class="project-type">Android Game · 2026</span>
+                <span class="project-type" data-i18n="p1.type">Android Game · 2026</span>
               </div>
               <div class="project-body">
                 <h3>Druk. Draai. Raad!</h3>
-                <p>
+                <p data-i18n="p1.desc">
                   Android party game built in Jetpack Compose, inspired by
                   classic Dutch word and board games like Pim Pam Pet.
                 </p>
@@ -196,22 +198,22 @@
             <article class="card project-card">
               <div class="project-banner banner-lime">
                 <span class="project-index">02</span>
-                <span class="project-type">In Development · 2026</span>
+                <span class="project-type" data-i18n="p2.type">In Development · 2026</span>
               </div>
               <div class="project-body">
                 <h3>TafelTennisRadar</h3>
-                <p>
+                <p data-i18n="p2.desc">
                   Crowdsourced app mapping public table tennis tables, featuring
                   computer vision capabilities and a custom weather forecast
                   algorithm.
                 </p>
                 <ul class="tag-list">
                   <li class="tag">Computer Vision</li>
-                  <li class="tag">Crowdsourcing</li>
-                  <li class="tag">Algorithms</li>
+                  <li class="tag" data-i18n="p2.tag2">Crowdsourcing</li>
+                  <li class="tag" data-i18n="p2.tag3">Algorithms</li>
                 </ul>
                 <div class="project-links">
-                  <span class="badge badge-lavender">Work in progress</span>
+                  <span class="badge badge-lavender" data-i18n="p2.wip">Work in progress</span>
                 </div>
               </div>
             </article>
@@ -219,17 +221,17 @@
             <article class="card project-card">
               <div class="project-banner banner-blue">
                 <span class="project-index">03</span>
-                <span class="project-type">Website · 2025</span>
+                <span class="project-type" data-i18n="p3.type">Website · 2025</span>
               </div>
               <div class="project-body">
                 <h3>Horti Business Senegal</h3>
-                <p>
+                <p data-i18n="p3.desc">
                   Website built for an international project focused on
                   improving and innovating agriculture in Senegal.
                 </p>
                 <ul class="tag-list">
                   <li class="tag">Web</li>
-                  <li class="tag">International</li>
+                  <li class="tag" data-i18n="p3.tag2">International</li>
                   <li class="tag">2025</li>
                 </ul>
                 <div class="project-links">
@@ -238,6 +240,7 @@
                     class="btn btn-primary btn-sm"
                     target="_blank"
                     rel="noreferrer"
+                    data-i18n="p3.cta"
                   >
                     Visit Site ↗
                   </a>
@@ -248,17 +251,17 @@
             <article class="card project-card">
               <div class="project-banner banner-yellow">
                 <span class="project-index">04</span>
-                <span class="project-type">Application · 2022</span>
+                <span class="project-type" data-i18n="p4.type">Application · 2022</span>
               </div>
               <div class="project-body">
-                <h3>Egg-sellent Invoice Generator</h3>
-                <p>
+                <h3 data-i18n="p4.title">Egg-sellent Invoice Generator</h3>
+                <p data-i18n="p4.desc">
                   Desktop/app tool built for Egg-sellent employees to
                   automatically generate weekly invoices and balances.
                 </p>
                 <ul class="tag-list">
-                  <li class="tag">Automation</li>
-                  <li class="tag">Invoicing</li>
+                  <li class="tag" data-i18n="p4.tag1">Automation</li>
+                  <li class="tag" data-i18n="p4.tag2">Invoicing</li>
                   <li class="tag">2022</li>
                 </ul>
                 <div class="project-links">
@@ -280,13 +283,13 @@
       <section id="skills" class="section">
         <div class="container">
           <div class="section-heading">
-            <h2>Tech Stack</h2>
-            <span class="badge badge-lavender">Skills &amp; tools</span>
+            <h2 data-i18n="skills.heading">Tech Stack</h2>
+            <span class="badge badge-lavender" data-i18n="skills.badge">Skills &amp; tools</span>
           </div>
 
           <div class="skills-grid">
             <div class="card skill-card">
-              <h3>Languages</h3>
+              <h3 data-i18n="skills.languages">Languages</h3>
               <ul class="tag-list">
                 <li class="tag">Java</li>
                 <li class="tag">Python</li>
@@ -299,7 +302,7 @@
             </div>
 
             <div class="card skill-card">
-              <h3>Frameworks &amp; APIs</h3>
+              <h3 data-i18n="skills.frameworks">Frameworks &amp; APIs</h3>
               <ul class="tag-list">
                 <li class="tag">React</li>
                 <li class="tag">Angular</li>
@@ -318,7 +321,7 @@
             </div>
 
             <div class="card skill-card">
-              <h3>Platforms &amp; Ways of Working</h3>
+              <h3 data-i18n="skills.platforms">Platforms &amp; Ways of Working</h3>
               <ul class="tag-list">
                 <li class="tag">Android</li>
                 <li class="tag">Web</li>
@@ -337,30 +340,30 @@
         <div class="container">
           <div class="card about-card">
             <div class="about-copy">
-              <h2>Education &amp; About</h2>
+              <h2 data-i18n="about.heading">Education &amp; About</h2>
               <ul class="edu-list">
                 <li>
                   <strong>Avans Hogeschool, Breda</strong>: BSc Informatica
-                  <span>Aug 2023 – Jun 2027</span>
+                  <span data-i18n="about.avansDates">Aug 2023 – Jun 2027</span>
                 </li>
                 <li>
                   <strong>Hanze, Groningen</strong>: Minor Game Design &amp;
                   Development
-                  <span>Sep 2025 – Jan 2026</span>
-                  <p class="edu-note">
+                  <span data-i18n="about.hanzeDates">Sep 2025 – Jan 2026</span>
+                  <p class="edu-note" data-i18n="about.hanzeNote">
                     Completed a game project inside a multidisciplinary team of
                     70 students.
                   </p>
                 </li>
               </ul>
-              <p class="lang-note">
+              <p class="lang-note" data-i18n-html="about.langs">
                 <strong>Languages:</strong> Dutch (native) · English (Cambridge
                 C1)
               </p>
             </div>
             <div class="about-cta" id="contact">
-              <h3>Let's build something together.</h3>
-              <p>
+              <h3 data-i18n="contact.heading">Let's build something together.</h3>
+              <p data-i18n="contact.desc">
                 Always happy to chat about internships, collaborations, or
                 interesting side projects.
               </p>
@@ -385,9 +388,97 @@
 
     <footer class="footer">
       <div class="container footer-inner">
-        <p>© 2026 Dymo Waltheer. Built with plain HTML &amp; CSS.</p>
-        <a href="#top" class="back-to-top">Back to top ↑</a>
+        <p data-i18n="footer.copy">© 2026 Dymo Waltheer. Built with HTML &amp; CSS.</p>
+        <a href="#top" class="back-to-top" data-i18n="footer.top">Back to top ↑</a>
       </div>
     </footer>
+
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+      <div class="custom-cursor-inner">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+          <path
+            transform="translate(7 7)"
+            fill="#000"
+            d="M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z"
+          />
+          <path
+            class="custom-cursor-fill"
+            stroke="#000"
+            stroke-width="8"
+            stroke-linejoin="round"
+            d="M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z"
+          />
+          <circle
+            class="custom-cursor-dot"
+            cx="56"
+            cy="56"
+            r="10"
+            fill="#000"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <script src="i18n.js"></script>
+    <script>
+      (() => {
+        const finePointer = window.matchMedia(
+          "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)"
+        );
+        if (!finePointer.matches) return;
+
+        const cursor = document.getElementById("custom-cursor");
+        if (!cursor) return;
+
+        document.documentElement.classList.add("has-custom-cursor");
+
+        let targetX = -100;
+        let targetY = -100;
+        let currentX = -100;
+        let currentY = -100;
+        const speed = 0.45;
+        let started = false;
+
+        const interactiveSelector = "a, button, .btn, [role='button']";
+
+        const animate = () => {
+          currentX += (targetX - currentX) * speed;
+          currentY += (targetY - currentY) * speed;
+          cursor.style.transform = `translate3d(${currentX.toFixed(2)}px, ${currentY.toFixed(2)}px, 0)`;
+          requestAnimationFrame(animate);
+        };
+
+        document.addEventListener("pointermove", (e) => {
+          targetX = e.clientX;
+          targetY = e.clientY;
+          if (!started) {
+            currentX = targetX;
+            currentY = targetY;
+            started = true;
+            cursor.classList.add("is-visible");
+            requestAnimationFrame(animate);
+          } else {
+            cursor.classList.add("is-visible");
+          }
+
+          cursor.classList.toggle(
+            "is-hovering",
+            Boolean(e.target.closest(interactiveSelector))
+          );
+        });
+
+        document.addEventListener("pointerdown", () => {
+          cursor.classList.add("is-clicking");
+        });
+
+        document.addEventListener("pointerup", () => {
+          cursor.classList.remove("is-clicking");
+        });
+
+        document.documentElement.addEventListener("pointerleave", () => {
+          cursor.classList.remove("is-visible");
+        });
+      })();
+    </script>
   </body>
 </html>

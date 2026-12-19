@@ -90,8 +90,9 @@ a {
 .brand-badge {
   display: inline-grid;
   place-items: center;
-  width: 34px;
+  min-width: 34px;
   height: 34px;
+  padding: 0 0.5rem;
   background-color: var(--yellow);
   border: var(--border-width) solid var(--border);
   border-radius: var(--radius);
@@ -111,6 +112,41 @@ a {
   text-decoration: underline;
   text-decoration-thickness: 3px;
   text-underline-offset: 4px;
+}
+
+.lang-toggle {
+  display: inline-flex;
+  align-items: stretch;
+  border: var(--border-width) solid var(--border);
+  border-radius: var(--radius);
+  box-shadow: 2px 2px 0 0 #000;
+  overflow: hidden;
+  background-color: var(--surface);
+  align-self: center;
+  margin-top: -2px;
+}
+
+.lang-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 0;
+  background: transparent;
+  padding: 0.45rem 0.7rem;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  line-height: 1;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.lang-btn + .lang-btn {
+  border-left: var(--border-width) solid var(--border);
+}
+
+.lang-btn.is-active {
+  background-color: var(--lime);
 }
 
 /* Buttons (matches neobrutalism-mcp-server hover press-down) */
@@ -614,6 +650,97 @@ a {
   border-radius: var(--radius);
   padding: 0.35rem 0.75rem;
   box-shadow: 2px 2px 0 0 #000;
+}
+
+::selection {
+  background-color: var(--yellow);
+  color: #000000;
+}
+
+.highlight::selection,
+.highlight *::selection,
+.btn-primary::selection,
+.btn-primary *::selection,
+.badge-yellow::selection,
+.banner-yellow::selection,
+.banner-yellow *::selection,
+.brand-badge::selection,
+.back-to-top::selection,
+.marquee::selection,
+.marquee *::selection {
+  background-color: #000000;
+  color: var(--yellow);
+}
+
+/* Custom Star Spark Cursor */
+.custom-cursor {
+  display: none;
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .has-custom-cursor,
+  .has-custom-cursor * {
+    cursor: none !important;
+  }
+
+  .has-custom-cursor .custom-cursor {
+    display: block;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 38px;
+    height: 38px;
+    margin: -18px 0 0 -18px;
+    pointer-events: none;
+    z-index: 9999;
+    opacity: 0;
+    will-change: transform, opacity;
+    transition: opacity 0.18s ease;
+  }
+
+  .has-custom-cursor .custom-cursor.is-visible {
+    opacity: 1;
+  }
+
+  .custom-cursor-inner {
+    width: 100%;
+    height: 100%;
+    transform: rotate(0deg) scale(1);
+    transition: transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .custom-cursor.is-hovering .custom-cursor-inner {
+    transform: rotate(45deg) scale(1.2);
+  }
+
+  .custom-cursor.is-clicking .custom-cursor-inner {
+    transform: rotate(22deg) scale(0.84);
+  }
+
+  .custom-cursor.is-hovering.is-clicking .custom-cursor-inner {
+    transform: rotate(45deg) scale(0.95);
+  }
+
+  .custom-cursor-fill {
+    fill: var(--lime);
+    transition: fill 0.2s ease;
+  }
+
+  .custom-cursor.is-hovering .custom-cursor-fill {
+    fill: var(--pink);
+  }
+
+  .custom-cursor-dot {
+    opacity: 0;
+    transform-origin: 56px 56px;
+    transform: scale(0.2);
+    transition: opacity 0.2s ease, transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .custom-cursor.is-hovering .custom-cursor-dot {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
 /* Responsive */
