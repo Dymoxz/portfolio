@@ -55,6 +55,73 @@
       "contact.copied": "Copied!",
       "footer.copy": "© 2026 Dymo Waltheer. Built with HTML & CSS.",
       "footer.top": "Back to top ↑",
+      "proj.details": "Details →",
+      "proj.back": "← Back to projects",
+      "proj.allProjects": "All Projects",
+      "proj.year": "Year",
+      "proj.typeLabel": "Type",
+      "proj.languages": "Languages",
+      "proj.platform": "Platform",
+      "proj.stack": "Stack",
+      "proj.screenshots": "Screenshots",
+      "proj.highlights": "Highlights",
+      "proj.comingSoonBadge": "Coming soon",
+      "proj.comingSoonTitle": "Screenshots & details coming soon.",
+      "proj.comingSoonDesc":
+        "This project page is ready and will be updated with screenshots and a short overview soon.",
+      "hbs.lead":
+        "Website built for an international project focused on improving and innovating sustainable onion farming and agriculture in Senegal.",
+      "hbs.typeVal": "Web Platform",
+      "hbs.img1Alt": "Horti Business Senegal home page with aerial view of onion farms",
+      "hbs.img1Cap":
+        "Full-bleed landing page featuring aerial farm imagery and quick EN/FR language switching.",
+      "hbs.img2Alt": "Horti Business Senegal publications page with PDF sheets",
+      "hbs.img2Cap":
+        "Publications hub powered by a Strapi CMS where visitors can preview or download research papers and technical PDF sheets.",
+      "hbs.img3Alt": "Horti Business Senegal partners page with interactive logo cards",
+      "hbs.img3Cap":
+        "Partner directory with clean logo cards that reveal company details and links on hover.",
+      "hbs.img4Alt": "Horti Business Senegal French contact page with form and embedded map",
+      "hbs.img4Cap":
+        "Localized French contact page with an inquiry form, social links, and embedded map for ENSA Thiès.",
+      "hbs.h1":
+        "Built with full English and French localization to serve both international and Senegalese stakeholders.",
+      "hbs.h2":
+        "Structured publications page powered by a Strapi CMS, with direct in-browser PDF viewing and downloads for agricultural research.",
+      "hbs.h3": "Clean, calm visual design.",
+      "ddr.lead":
+        "Android party game built in Jetpack Compose, inspired by classic Dutch word and board games like Pim Pam Pet. Started during my Game Design minor and continued developing individually through release.",
+      "ddr.platformVal": "Phone · Tablet · Foldable",
+      "ddr.img1Alt":
+        "Druk. Draai. Raad! player setup screen with difficulty and card count options",
+      "ddr.img1Cap":
+        "Add players with optional photos, pick a difficulty, and choose deck length.",
+      "ddr.img2Alt":
+        "Druk. Draai. Raad! gameplay screen showing a prompt card, letter wheel, and live scores",
+      "ddr.img2Cap":
+        "Category prompt, spinning letter wheel, and one-tap live scoring.",
+      "ddr.img3Alt":
+        "Druk. Draai. Raad! winners podium screen with final rankings and confetti",
+      "ddr.img3Cap":
+        "Podium screen with confetti, full rankings, and instant rematch.",
+      "ddr.img4Alt":
+        "Druk. Draai. Raad! settings dialog with language, music, sound effects, and vibration toggles",
+      "ddr.img4Cap":
+        "Switch language and toggle music, sound effects, and haptics.",
+      "ddr.img5Alt":
+        "Druk. Draai. Raad! how to play onboarding modal with confetti",
+      "ddr.img5Cap":
+        "Quick visual walkthrough so new players can jump straight in.",
+      "ddr.img6Alt":
+        "Druk. Draai. Raad! split-pane layout optimized for tablets and foldables",
+      "ddr.img6Cap":
+        "Adaptive split-pane layout optimized for tablets and foldable displays, placing the prompt card and letter wheel beside the player scoreboard.",
+      "ddr.h1":
+        "Started as a project during my Game Design & Development minor at Hanze and continued developing it individually afterwards.",
+      "ddr.h2":
+        "Built natively for Android using Kotlin and Jetpack Compose with a responsive layout optimized for phones, tablets, and foldables.",
+      "ddr.h3":
+        "Supports custom players with optional photos, multiple difficulty levels, audio, haptics, and a live Google Play Store release.",
     },
     nl: {
       "meta.title": "Dymo Waltheer | Software Developer",
@@ -110,13 +177,82 @@
       "contact.copied": "Gekopieerd!",
       "footer.copy": "© 2026 Dymo Waltheer. Gebouwd met HTML & CSS.",
       "footer.top": "Naar boven ↑",
+      "proj.details": "Details →",
+      "proj.back": "← Terug naar projecten",
+      "proj.allProjects": "Alle projecten",
+      "proj.year": "Jaar",
+      "proj.typeLabel": "Type",
+      "proj.languages": "Talen",
+      "proj.platform": "Platform",
+      "proj.stack": "Stack",
+      "proj.screenshots": "Screenshots",
+      "proj.highlights": "Hoogtepunten",
+      "proj.comingSoonBadge": "Binnenkort",
+      "proj.comingSoonTitle": "Screenshots & uitleg volgen binnenkort.",
+      "proj.comingSoonDesc":
+        "Deze projectpagina staat klaar en wordt binnenkort aangevuld met screenshots en een korte toelichting.",
+      "hbs.lead":
+        "Website gebouwd voor een internationaal project gericht op het verbeteren en innoveren van duurzame uienteelt en landbouw in Senegal.",
+      "hbs.typeVal": "Webplatform",
+      "hbs.img1Alt": "Horti Business Senegal homepagina met luchtfoto van uienvelden",
+      "hbs.img1Cap":
+        "Landingpagina met luchtfoto's van het projectgebied en directe EN/FR taalschakelaar.",
+      "hbs.img2Alt": "Horti Business Senegal publicatiepagina met PDF-documenten",
+      "hbs.img2Cap":
+        "Publicatie-overzicht beheerd via een Strapi CMS waar bezoekers onderzoeksdocumenten en technische PDF's direct kunnen bekijken of downloaden.",
+      "hbs.img3Alt": "Horti Business Senegal partnerpagina met interactieve logokaarten",
+      "hbs.img3Cap":
+        "Partneroverzicht met strakke logokaarten die bij hover meer informatie en links tonen.",
+      "hbs.img4Alt": "Horti Business Senegal Franstalige contactpagina met formulier en kaart",
+      "hbs.img4Cap":
+        "Franstalige contactpagina met formulier, social links en ingebedde kaart van ENSA Thiès.",
+      "hbs.h1":
+        "Volledig tweetalig (Engels en Frans) opgezet voor zowel internationale als Senegalese partners.",
+      "hbs.h2":
+        "Overzichtelijke publicatiepagina beheerd via een Strapi CMS, met directe PDF-preview en downloads voor landbouwonderzoek.",
+      "hbs.h3": "Rustig, overzichtelijk ontwerp.",
+      "ddr.lead":
+        "Android party game ontwikkeld in Jetpack Compose, geïnspireerd op bekende woord- en bordspellen zoals Pim Pam Pet. Gestart tijdens mijn minor Game Design en daarna zelfstandig verder ontwikkeld.",
+      "ddr.platformVal": "Telefoon · Tablet · Foldable",
+      "ddr.img1Alt":
+        "Druk. Draai. Raad! spelersinstelscherm met moeilijkheidsgraad en aantal kaarten",
+      "ddr.img1Cap":
+        "Voeg spelers met optionele foto's toe, kies een moeilijkheidsgraad en stel de spelduur in.",
+      "ddr.img2Alt":
+        "Druk. Draai. Raad! spelscherm met opdrachtkaart, letterwiel en scores",
+      "ddr.img2Cap":
+        "Categoriekaart, draaiend letterwiel en directe puntentelling met één tik.",
+      "ddr.img3Alt":
+        "Druk. Draai. Raad! podiumscherm met eindstand en confetti",
+      "ddr.img3Cap":
+        "Podiumscherm met confetti, volledige eindstand en direct opnieuw spelen.",
+      "ddr.img4Alt":
+        "Druk. Draai. Raad! instellingenscherm met taal, muziek, geluidseffecten en trillingen",
+      "ddr.img4Cap":
+        "Wissel van taal en schakel muziek, geluidseffecten en trillingen in of uit.",
+      "ddr.img5Alt":
+        "Druk. Draai. Raad! uitlegscherm met confetti",
+      "ddr.img5Cap":
+        "Korte visuele uitleg zodat nieuwe spelers direct kunnen beginnen.",
+      "ddr.img6Alt":
+        "Druk. Draai. Raad! split-pane layout geoptimaliseerd voor tablets en foldables",
+      "ddr.img6Cap":
+        "Adaptieve split-pane layout geoptimaliseerd voor tablets en foldables, met de opdrachtkaart en het letterwiel naast het scorebord.",
+      "ddr.h1":
+        "Gestart als project tijdens mijn minor Game Design & Development aan de Hanze en daarna zelfstandig verder ontwikkeld.",
+      "ddr.h2":
+        "Native gebouwd voor Android met Kotlin en Jetpack Compose en geoptimaliseerd voor telefoons, tablets en foldables.",
+      "ddr.h3":
+        "Ondersteuning voor eigen spelers met optionele foto's, meerdere moeilijkheidsgraden, audio, haptische feedback en een release in de Google Play Store.",
     },
   };
 
   const applyLanguage = (lang) => {
     const dict = translations[lang] || translations.en;
     document.documentElement.lang = lang;
-    document.title = dict["meta.title"];
+    if (document.body.dataset.page === "home") {
+      document.title = dict["meta.title"];
+    }
 
     document.querySelectorAll("[data-i18n]").forEach((el) => {
       const key = el.getAttribute("data-i18n");

@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Druk. Draai. Raad! | Dymo Waltheer</title>
+    <meta
+      name="description"
+      content="Android party game built in Kotlin and Jetpack Compose, inspired by classic Dutch word and board games like Pim Pam Pet. Optimized for phones, tablets, and foldables."
+    />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpath transform='translate(7 7)' fill='%23000' d='M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z'/%3E%3Cpath fill='%23a3e635' stroke='%23000' stroke-width='8' stroke-linejoin='round' d='M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z'/%3E%3C/svg%3E"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Druk. Draai. Raad! | Dymo Waltheer" />
+    <meta
+      property="og:description"
+      content="Android party game built in Kotlin and Jetpack Compose, optimized for phones, tablets, and foldables."
+    />
+    <meta
+      property="og:image"
+      content="../images/projects/druk-draai-raad/Screenshot_20261220_183656.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles.css?v=14" />
+  </head>
+  <body id="top">
+    <header class="navbar">
+      <div class="container nav-inner">
+        <div class="lang-toggle" role="group" aria-label="Language">
+          <button
+            type="button"
+            class="lang-btn is-active"
+            data-lang-btn="en"
+            aria-pressed="true"
+          >
+            EN
+          </button>
+          <button
+            type="button"
+            class="lang-btn"
+            data-lang-btn="nl"
+            aria-pressed="false"
+          >
+            NL
+          </button>
+        </div>
+
+        <nav class="nav-links" aria-label="Primary">
+          <a href="../index.html#projects" class="btn btn-neutral btn-sm" data-i18n="proj.back">
+            ← Back to projects
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="project-page">
+      <div class="container">
+        <section class="project-hero">
+          <span class="badge badge-pink" data-i18n="p1.type">Android Game · 2026</span>
+          <h1>Druk. Draai. Raad!</h1>
+          <p class="lead" data-i18n="ddr.lead">
+            Android party game built in Jetpack Compose, inspired by classic
+            Dutch word and board games like Pim Pam Pet. Started during my Game
+            Design minor and continued developing individually through release.
+          </p>
+
+          <div class="hero-actions">
+            <a
+              href="https://play.google.com/store/apps/details?id=com.dymoxz.druk_draai_raad"
+              class="btn btn-primary"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Google Play ↗
+            </a>
+            <a href="../index.html#projects" class="btn btn-neutral" data-i18n="proj.allProjects">
+              All Projects
+            </a>
+          </div>
+
+          <div class="facts-grid">
+            <div class="card fact-card">
+              <span class="fact-label" data-i18n="proj.year">Year</span>
+              <strong>2026</strong>
+            </div>
+            <div class="card fact-card">
+              <span class="fact-label" data-i18n="proj.platform">Platform</span>
+              <strong data-i18n="ddr.platformVal">Phone · Tablet · Foldable</strong>
+            </div>
+            <div class="card fact-card">
+              <span class="fact-label" data-i18n="proj.stack">Stack</span>
+              <strong>Kotlin · Compose</strong>
+            </div>
+          </div>
+        </section>
+
+        <section class="project-section">
+          <div class="section-heading">
+            <h2 data-i18n="proj.screenshots">Screenshots</h2>
+            <span class="badge badge-yellow">06</span>
+          </div>
+
+          <div class="screenshot-grid screenshot-grid-portrait">
+            <figure class="card screenshot-card">
+              <div class="card-topbar banner-pink">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">home</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183615.png"
+                alt="Druk. Draai. Raad! player setup screen with difficulty and card count options"
+                data-i18n-alt="ddr.img1Alt"
+                class="screenshot-img screenshot-img-portrait"
+              />
+              <figcaption data-i18n="ddr.img1Cap">
+                Add players with optional photos, pick a difficulty, and choose deck length.
+              </figcaption>
+            </figure>
+
+            <figure class="card screenshot-card">
+              <div class="card-topbar banner-blue">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">tutorial</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183401.png"
+                alt="Druk. Draai. Raad! how to play onboarding modal with confetti"
+                data-i18n-alt="ddr.img5Alt"
+                class="screenshot-img screenshot-img-portrait"
+              />
+              <figcaption data-i18n="ddr.img5Cap">
+                Quick visual walkthrough so new players can jump straight in.
+              </figcaption>
+            </figure>
+
+            <figure class="card screenshot-card">
+              <div class="card-topbar banner-lime">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">settings</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183500.png"
+                alt="Druk. Draai. Raad! settings dialog with language, music, sound effects, and vibration toggles"
+                data-i18n-alt="ddr.img4Alt"
+                class="screenshot-img screenshot-img-portrait"
+              />
+              <figcaption data-i18n="ddr.img4Cap">
+                Switch language and toggle music, sound effects, and haptics.
+              </figcaption>
+            </figure>
+
+            <figure class="card screenshot-card">
+              <div class="card-topbar banner-yellow">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">winners</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183838.png"
+                alt="Druk. Draai. Raad! winners podium screen with final rankings and confetti"
+                data-i18n-alt="ddr.img3Alt"
+                class="screenshot-img screenshot-img-portrait"
+              />
+              <figcaption data-i18n="ddr.img3Cap">
+                Podium screen with confetti, full rankings, and instant rematch.
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="screenshot-row-pair">
+            <figure class="card screenshot-card pair-phone">
+              <div class="card-topbar banner-pink">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">gameplay</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183656.png"
+                alt="Druk. Draai. Raad! gameplay screen showing a prompt card, letter wheel, and live scores"
+                data-i18n-alt="ddr.img2Alt"
+                class="screenshot-img screenshot-img-portrait"
+              />
+              <figcaption data-i18n="ddr.img2Cap">
+                Category prompt, spinning letter wheel, and one-tap live scoring.
+              </figcaption>
+            </figure>
+
+            <figure class="card screenshot-card pair-tablet">
+              <div class="card-topbar banner-lime">
+                <span class="dot dot-red"></span>
+                <span class="dot dot-yellow"></span>
+                <span class="dot dot-green"></span>
+                <span class="card-filename">gameplay-tablet</span>
+              </div>
+              <img
+                src="../images/projects/druk-draai-raad/Screenshot_20261220_183948.png"
+                alt="Druk. Draai. Raad! split-pane layout optimized for tablets and foldables"
+                data-i18n-alt="ddr.img6Alt"
+                class="screenshot-img screenshot-img-wide"
+              />
+              <figcaption data-i18n="ddr.img6Cap">
+                Adaptive split-pane layout optimized for tablets and foldable displays, placing the prompt card and letter wheel beside the player scoreboard.
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="project-section">
+          <div class="card highlights-card">
+            <h2 data-i18n="proj.highlights">Highlights</h2>
+            <ul class="highlights-list">
+              <li data-i18n="ddr.h1">
+                Started as a project during my Game Design &amp; Development minor at Hanze and continued developing it individually afterwards.
+              </li>
+              <li data-i18n="ddr.h2">
+                Built natively for Android using Kotlin and Jetpack Compose with a responsive layout optimized for phones, tablets, and foldables.
+              </li>
+              <li data-i18n="ddr.h3">
+                Supports custom players with optional photos, multiple difficulty levels, audio, haptics, and a live Google Play Store release.
+              </li>
+            </ul>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p data-i18n="footer.copy">© 2026 Dymo Waltheer. Built with HTML &amp; CSS.</p>
+        <a href="#top" class="back-to-top" data-i18n="footer.top">Back to top ↑</a>
+      </div>
+    </footer>
+
+    <div class="custom-cursor" id="custom-cursor" aria-hidden="true">
+      <div class="custom-cursor-inner">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+          <path
+            transform="translate(7 7)"
+            fill="#000"
+            d="M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z"
+          />
+          <path
+            class="custom-cursor-fill"
+            stroke="#000"
+            stroke-width="8"
+            stroke-linejoin="round"
+            d="M56 10C59 42 70 53 102 56C70 59 59 70 56 102C53 70 42 59 10 56C42 53 53 42 56 10Z"
+          />
+          <circle
+            class="custom-cursor-dot"
+            cx="56"
+            cy="56"
+            r="10"
+            fill="#000"
+          />
+        </svg>
+      </div>
+    </div>
+
+    <script src="../i18n.js?v=7"></script>
+    <script>
+      (() => {
+        const finePointer = window.matchMedia(
+          "(hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference)"
+        );
+        if (!finePointer.matches) return;
+        const cursor = document.getElementById("custom-cursor");
+        if (!cursor) return;
+        document.documentElement.classList.add("has-custom-cursor");
+
+        let targetX = -100;
+        let targetY = -100;
+        let currentX = -100;
+        let currentY = -100;
+        const speed = 0.45;
+        let started = false;
+        const interactiveSelector = "a, button, .btn, [role='button']";
+
+        const animate = () => {
+          currentX += (targetX - currentX) * speed;
+          currentY += (targetY - currentY) * speed;
+          cursor.style.transform = `translate3d(${currentX.toFixed(2)}px, ${currentY.toFixed(2)}px, 0)`;
+          requestAnimationFrame(animate);
+        };
+
+        document.addEventListener("pointermove", (e) => {
+          targetX = e.clientX;
+          targetY = e.clientY;
+          if (!started) {
+            currentX = targetX;
+            currentY = targetY;
+            started = true;
+            cursor.classList.add("is-visible");
+            requestAnimationFrame(animate);
+          } else {
+            cursor.classList.add("is-visible");
+          }
+          cursor.classList.toggle(
+            "is-hovering",
+            Boolean(e.target.closest(interactiveSelector))
+          );
+        });
+        document.addEventListener("pointerdown", () =>
+          cursor.classList.add("is-clicking")
+        );
+        document.addEventListener("pointerup", () =>
+          cursor.classList.remove("is-clicking")
+        );
+        document.documentElement.addEventListener("pointerleave", () =>
+          cursor.classList.remove("is-visible")
+        );
+      })();
+    </script>
+  </body>
+</html>
