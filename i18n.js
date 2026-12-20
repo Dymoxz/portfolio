@@ -52,6 +52,7 @@
       "contact.heading": "Let's build something together.",
       "contact.desc":
         "Always happy to chat about internships, collaborations, or interesting side projects.",
+      "contact.copied": "Copied!",
       "footer.copy": "© 2026 Dymo Waltheer. Built with HTML & CSS.",
       "footer.top": "Back to top ↑",
     },
@@ -106,6 +107,7 @@
       "contact.heading": "Laten we samen iets bouwen.",
       "contact.desc":
         "Altijd open voor een gesprek over stages, samenwerkingen of toffe projecten.",
+      "contact.copied": "Gekopieerd!",
       "footer.copy": "© 2026 Dymo Waltheer. Gebouwd met HTML & CSS.",
       "footer.top": "Naar boven ↑",
     },
