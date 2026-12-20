@@ -33,7 +33,7 @@
       href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=4" />
+    <link rel="stylesheet" href="styles.css?v=7" />
   </head>
   <body id="top">
     <header class="navbar">
@@ -459,6 +459,89 @@
     </div>
 
     <script src="i18n.js?v=3"></script>
+    <script>
+      (() => {
+        const navLinks = Array.from(
+          document.querySelectorAll('.nav-links a:not(.btn)[href^="#"]')
+        );
+        const sections = navLinks
+          .map((link) => document.querySelector(link.getAttribute("href")))
+          .filter(Boolean);
+        if (!sections.length) return;
+
+        const setActive = (id) => {
+          navLinks.forEach((link) => {
+            const matches = link.getAttribute("href") === `#${id}`;
+            link.classList.toggle("is-active", matches);
+            if (matches) {
+              link.setAttribute("aria-current", "true");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        };
+
+        let lockedId = null;
+        let lockTimer = null;
+
+        navLinks.forEach((link) => {
+          link.addEventListener("click", () => {
+            lockedId = link.getAttribute("href").slice(1);
+            setActive(lockedId);
+            clearTimeout(lockTimer);
+            lockTimer = setTimeout(() => {
+              lockedId = null;
+            }, 900);
+          });
+        });
+
+        const clearLock = () => {
+          if (lockedId) {
+            lockedId = null;
+            clearTimeout(lockTimer);
+          }
+        };
+        window.addEventListener("wheel", clearLock, { passive: true });
+        window.addEventListener("touchmove", clearLock, { passive: true });
+
+        let ticking = false;
+        const updateActive = () => {
+          if (lockedId) {
+            ticking = false;
+            return;
+          }
+
+          const atBottom =
+            window.innerHeight + window.scrollY >=
+            document.documentElement.scrollHeight - 4;
+
+          if (atBottom) {
+            setActive(sections[sections.length - 1].id);
+          } else {
+            const scrollPos = window.scrollY + 160;
+            let activeId = "";
+            for (const section of sections) {
+              if (scrollPos >= section.offsetTop) {
+                activeId = section.id;
+              }
+            }
+            setActive(activeId);
+          }
+          ticking = false;
+        };
+
+        const onScroll = () => {
+          if (!ticking) {
+            ticking = true;
+            requestAnimationFrame(updateActive);
+          }
+        };
+
+        window.addEventListener("scroll", onScroll, { passive: true });
+        window.addEventListener("resize", onScroll, { passive: true });
+        updateActive();
+      })();
+    </script>
     <script>
       (() => {
         const copyBtn = document.getElementById("copy-email-btn");
